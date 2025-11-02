@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Submit Your Complaint</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Submit Complaint</a>
+            <a href="status.html">Check Status</a>
+        </nav>
+    </header>
+    <main>
+        <form action="submit_form.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="complaint">Complaint:</label><br>
+            <textarea id="complaint" name="complaint" rows="5" required></textarea><br><br>
+
+            <button type="submit">Submit Complaint</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Student Complaint Management System</p>
+    </footer>
+</body>
+</html>
